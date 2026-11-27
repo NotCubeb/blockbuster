@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>blockbuster</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="portal">
+    <h1>blockbuster</h1>
+
+    <form id="open-form" class="open-form">
+      <label class="visually-hidden" for="site-address">Search a site or enter a web address</label>
+      <input id="site-address" type="text"
+             placeholder="Search a site or enter an address..."
+             autocomplete="off" spellcheck="false" required>
+      <button type="submit">Go</button>
+    </form>
+
+    <div class="featured">
+      <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a>
+    </div>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+  </main>
+
+  <script src="/script.js"></script>
+</body>
+</html>
